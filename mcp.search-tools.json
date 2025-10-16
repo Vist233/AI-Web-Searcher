@@ -1,15 +1,12 @@
 {
   "mcpServers": {
-    "search-tools": {
-      "command": "uv",
+    "aiwebsearcher": {
+      "command": "uvx",
       "args": [
-        "--directory",
-        "/absolute/path/to/search-mcp/searcher/src",
-        "run",
-        "python",
-        "server.py"
+        "aiwebsearcher"
       ]
     }
   }
 }
+
 
